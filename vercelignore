@@ -1,0 +1,6 @@
+ui.py
+generate_dataset.py
+requirements-ui.txt
+telemetry_data.csv
+__pycache__/
+.venv/
